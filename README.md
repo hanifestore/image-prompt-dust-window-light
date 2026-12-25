@@ -1,7 +1,8 @@
 # Dust in the Window Light
 
 [![make.fun · u-jackxyz72-one-image-prompt-that-always-works-5bffd438](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
-[![Rank](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/hanifestore/image-prompt-dust-window-light/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
+[![rank](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/hanifestore/image-prompt-dust-window-light/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
+[![reward](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/hanifestore/image-prompt-dust-window-light/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
 
 Entry for the make.fun bounty
 [One Image Prompt That Always Works](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
